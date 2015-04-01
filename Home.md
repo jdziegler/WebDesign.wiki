@@ -5,5 +5,9 @@ ServerIP: 104.236.214.218
 `ssh net_id@studentweb.comminfo.rutgers.edu`  
 For example:  
 `ssh jz312@studentweb.comminfo.rutgers.edu`  
+## My MySQL Password  
 MySQL Password: rKrBqYpXUPPf  
-`cd /www/studentweb.comminfo.rutgers.edu/htdocs/class-2015-1-04-547-320-03`
+## Next
+`cd /www/studentweb.comminfo.rutgers.edu/htdocs/class-2015-1-04-547-320-03`  
+## View website  
+http://studentweb.comminfo.rutgers.edu/class-2015-1-04-547-320-03/jz312/project
